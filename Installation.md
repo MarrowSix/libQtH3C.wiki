@@ -17,4 +17,4 @@ to install this to your system.
 
 ### Other
 
-Reference to [compile page]().
+Reference to [compile page](https://github.com/MarrowSix/libQtH3C/wiki/Compile).
